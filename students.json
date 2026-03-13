@@ -1,0 +1,39 @@
+{
+  "students" : [ {
+    "id" : "f23e1f13-2a5f-4da6-8e16-cdb15b37d90f",
+    "name" : "张三丰",
+    "age" : 18,
+    "gender" : "男",
+    "birthDate" : "2006-05-15",
+    "idCard" : "110101200605150001",
+    "householdRegistration" : "北京市",
+    "homeAddress" : "北京市海淀区",
+    "className" : "一班",
+    "grade" : "高三",
+    "scores" : { }
+  }, {
+    "id" : "f81edd97-acbe-477c-af65-2630e95e1997",
+    "name" : "张三",
+    "age" : 17,
+    "gender" : "女",
+    "birthDate" : "2007-03-10",
+    "idCard" : "110101200703100002",
+    "householdRegistration" : "北京市",
+    "homeAddress" : "北京市朝阳区",
+    "className" : "二班",
+    "grade" : "高三",
+    "scores" : { }
+  }, {
+    "id" : "1d11bb53-656a-4571-b143-f9d6cf1c46ef",
+    "name" : "李四",
+    "age" : 18,
+    "gender" : "男",
+    "birthDate" : "2006-08-20",
+    "idCard" : "110101200608200003",
+    "householdRegistration" : "北京市",
+    "homeAddress" : "北京市西城区",
+    "className" : "一班",
+    "grade" : "高三",
+    "scores" : { }
+  } ]
+}
